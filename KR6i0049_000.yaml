@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0049/t/v1/juan/0
+seq: 0
+front:
+  text: 灌頂經卷第十二
+  hash: sha256:f1cbbba47c6d29e3cbe2e96d939a9c3598e647cd721ee26e20335568275a3979
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 藥師琉璃光七佛本願功德經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0451.xml
+    old_id: T14n0451
+hash: sha256:e66e8c8ceab296fa228b17f782c82ba3b8766c674ce2ff5c9a8387d3ccef37fb
